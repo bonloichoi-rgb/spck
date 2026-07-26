@@ -9,7 +9,8 @@ body {
     justify-content: center; /* ĐƯA FORM RA GIỮA THEO CHIỀU NGANG */
     align-items: center;   
     min-height: 80vh;
-    padding:15px
+    padding:15px;
+    background-image:url("../Buoi_10/spash_screenl.jpg");
 }
 
 .log{
@@ -34,5 +35,16 @@ body {
 
 .Input{
     display:flex;
-    align-items: center;   
+    align-items: center;
+    border-bottom: 2px solid #ffffff; 
+    padding-bottom: 5px;  
+    width: 600px;    
+}
+
+.Input i{
+     margin-right: 10px;    /* 3. Tạo khoảng cách vừa phải giữa icon và chữ input */
+}
+
+.Input input{
+    border:none;
 }
